@@ -1,0 +1,24 @@
+#!/bin/bash
+
+echo "enter the students marks"
+read marks
+
+if [ $marks -gt 90 ]
+then
+     echo "It is distinction"
+elif [ $marks -le 90 ] && [ $marks -gt 75 ]
+then 
+     echo "It is first class"
+elif [ $marks -le 75 ] && [ $marks -gt 60 ]
+then 
+     echo "It is second class"
+elif [ $marks -le 60 ] && [ $marks -gt 45 ]
+then
+     echo "It is Third class"
+elif [ $marks -le 45 ] && [ $marks -gt 45 ]
+then 
+     echo "It is just pass"
+elif [ $marks -le 35 ]
+then
+     echo "it is fail"
+fi
